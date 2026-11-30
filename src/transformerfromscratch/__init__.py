@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from transformerfromscratch!")
+from transformerfromscratch.model import Transformer, ModelConfig
+
+__all__ = ["Transformer", "ModelConfig"]
